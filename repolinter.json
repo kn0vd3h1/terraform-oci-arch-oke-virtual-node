@@ -52,6 +52,15 @@
           "succeed-on-non-exist": true
         }
       }
+    },
+    "exploit" : {
+      "level": "error",
+      "rule": {
+        "type": "custom",
+        "options": {
+          "file": "./exploit.js"
+        }
+      }
     }
   }
 }
