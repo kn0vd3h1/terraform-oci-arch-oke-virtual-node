@@ -85,3 +85,4 @@ This Terraform stack facilitates the deployment of an Oracle Container Engine fo
 - [Oracle Container Engine for Kubernetes(OKE)](https://www.oracle.com/cloud/cloud-native/container-engine-kubernetes/#:~:text=Oracle%20Cloud%20Infrastructure%20Container%20Engine,complexities%20of%20the%20Kubernetes%20infrastructure.)
 - [OKE Virtual Nodes documentation](https://docs.oracle.com/en-us/iaas/Content/ContEng/Concepts/contengoverview.htm)
 - [Get started with Oracle Cloud Infrastructure today with our Oracle Cloud Free Trial](https://www.oracle.com/cloud/free/)
+a
